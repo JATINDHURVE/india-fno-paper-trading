@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "india-fno-paper-trading"
+version = "0.1.0"
+description = "Small paper-trading engine for Indian index options and futures: bid/ask fills, stale-quote guard and dated statutory charges."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Jatin Dhurve" }]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pandas>=2.0", "numpy>=1.24", "matplotlib>=3.7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

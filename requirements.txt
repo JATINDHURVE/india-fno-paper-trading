@@ -1,0 +1,4 @@
+pandas>=2.0       # demo tables only (the engine itself uses only the standard library)
+numpy>=1.24       # demo only
+matplotlib>=3.7   # demo chart only
+pytest>=7.0       # tests only
