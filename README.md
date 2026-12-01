@@ -1,4 +1,15 @@
-# india-fno-paper-trading
+<div align="center">
+
+# Indian F&O Paper Trading
+
+[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![engine](https://img.shields.io/badge/engine-standard%20library%20only-0F766E)]()
+[![tests](https://img.shields.io/badge/tests-35%20passing-2EA44F?logo=pytest&logoColor=white)](tests/)
+[![market](https://img.shields.io/badge/market-NSE%20|%20BSE%20F&O-B8860B)]()
+[![status](https://img.shields.io/badge/status-complete-147D64)]()
+[![license](https://img.shields.io/badge/license-MIT-64748B)](LICENSE)
+
+</div>
 
 A small, deterministic paper-trading engine for Indian index options and
 index futures, with a dated calculator for every statutory and exchange
